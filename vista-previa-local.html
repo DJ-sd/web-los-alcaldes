@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; frame-src https://www.google.com; img-src 'self' data: file:; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Restaurante Los Alcaldes · Vista previa local</title>
+<style>:root{--font-display:Georgia,'Times New Roman',serif;--font-body:system-ui,-apple-system,'Segoe UI',sans-serif}
+:root{--ink:#2b1a12;--ink-soft:#5a4337;--sand:#e9dcc3;--cream:#fbf6ea;--gold:#b08d4a;--gold-ink:#7a5c24;--line:#d8c8a8;--radius:4px;--max:1120px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--font-body),system-ui,sans-serif;font-size:1.0625rem;line-height:1.65}
+h1,h2,h3{font-family:var(--font-display),Georgia,serif;font-weight:600;line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.6rem,8vw,5rem)}h2{font-size:clamp(2rem,5vw,3.1rem)}h3{font-size:1.5rem}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--gold)}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--ink);color:var(--cream);padding:.75rem 1rem;z-index:100;border-radius:var(--radius)}
+.skip:focus{top:1rem}
+.wrap{width:min(100% - 2.5rem,var(--max));margin-inline:auto}
+section{padding:clamp(4rem,10vw,7rem) 0}
+.eyebrow{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-ink);font-weight:700;margin-bottom:1rem}
+.damero{height:28px;background:repeating-conic-gradient(var(--ink) 0 25%,var(--cream) 0 50%) 0 0/28px 28px;border-block:2px solid var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7rem 1.6rem;border:2px solid var(--ink);background:var(--ink);color:var(--cream);text-decoration:none;font-weight:700;border-radius:var(--radius);cursor:pointer;font:inherit;font-weight:700;transition:background .2s,color .2s}
+.btn:hover{background:var(--gold-ink);border-color:var(--gold-ink)}
+.btn.ghost{background:transparent;color:inherit}.btn.ghost:hover{background:var(--ink);color:var(--cream)}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+header.top{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:2px solid var(--ink)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:1rem}
+.brand{font-family:var(--font-display),serif;font-size:1.45rem;font-weight:700;text-decoration:none}
+.brand small{display:block;font:700 .62rem var(--font-body),sans-serif;letter-spacing:.25em;color:var(--gold-ink);text-transform:uppercase}
+.menu-btn{display:none;min-width:48px;min-height:48px;background:none;border:2px solid var(--ink);border-radius:var(--radius);font:inherit;font-weight:700;cursor:pointer}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-weight:600;padding:.6rem .2rem;display:inline-block;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--gold)}
+@media(max-width:860px){.menu-btn{display:block}nav{position:absolute;left:0;right:0;top:100%;background:var(--cream);border-bottom:2px solid var(--ink);display:none}nav.open{display:block}nav ul{flex-direction:column;gap:0;padding:.5rem 1.25rem 1rem}nav a{padding:.9rem 0;width:100%}}
+.hero{background:var(--ink);color:var(--cream);padding:clamp(5rem,14vw,10rem) 0 clamp(4rem,10vw,7rem);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60vmax;height:60vmax;border-radius:50%;border:1px solid rgba(176,141,74,.35);box-shadow:0 0 0 40px rgba(176,141,74,.06),0 0 0 90px rgba(176,141,74,.04);pointer-events:none}
+.hero .eyebrow{color:var(--gold)}.hero p{font-size:1.2rem;color:var(--sand)}
+.hero .btn{background:var(--gold);border-color:var(--gold);color:var(--ink)}.hero .btn:hover{background:var(--sand);border-color:var(--sand)}
+.hero .btn.ghost{background:transparent;color:var(--cream);border-color:var(--cream)}.hero .btn.ghost:hover{background:var(--cream);color:var(--ink)}
+.hero .wrap{position:relative;z-index:1;animation:rise .9s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.alt{background:var(--sand)}
+.pending{border:2px dashed var(--gold-ink);padding:1.5rem;border-radius:var(--radius);background:rgba(255,255,255,.4)}
+.pending strong{display:block;font-family:var(--font-display),serif;font-size:1.3rem}
+.cols{display:grid;gap:2.5rem;grid-template-columns:1fr}
+@media(min-width:860px){.cols{grid-template-columns:1fr 1fr;align-items:start}}
+.cat{margin-bottom:2rem}.dish{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px dotted var(--ink-soft)}
+.dish p{margin:0;color:var(--ink-soft)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.tile{aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:1rem;border:2px dashed var(--gold-ink);color:var(--ink-soft);border-radius:var(--radius);background:var(--sand)}
+.grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--ink)}
+address{font-style:normal}dl{margin:0}dt{font-weight:700;margin-top:1rem}dd{margin:0}
+.map{border:2px solid var(--ink);aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:1rem;background:var(--sand)}
+.map iframe{width:100%;height:100%;border:0}.map-frame{aspect-ratio:4/3;border:2px solid var(--ink)}.map-frame iframe{width:100%;height:100%;border:0}
+form{display:grid;gap:1.1rem;max-width:640px}
+label{font-weight:700;display:block;margin-bottom:.3rem}
+input,select,textarea{width:100%;min-height:48px;padding:.65rem .8rem;border:2px solid var(--ink);border-radius:var(--radius);background:#fff;color:var(--ink);font:inherit}
+input[aria-invalid=true]{border-color:#9b1c1c}
+.err{color:#9b1c1c;font-weight:600;margin:.3rem 0 0;font-size:.95rem}
+.row{display:grid;gap:1rem;grid-template-columns:1fr}@media(min-width:600px){.row{grid-template-columns:1fr 1fr 1fr}}
+.check{display:flex;gap:.7rem;align-items:flex-start}.check input{width:24px;min-height:24px;margin-top:.25rem}.check label{font-weight:400;margin:0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.status{padding:1rem;border:2px solid var(--ink);border-radius:var(--radius);background:var(--sand)}
+footer{background:var(--ink);color:var(--sand);padding:3rem 0}footer a{color:var(--cream)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(forced-colors:active){.btn{border:2px solid ButtonText}}
+/* ---- v2: identidad, animación y móvil ---- */
+.hero .wrap{animation:none;display:grid;gap:2.5rem;grid-template-columns:1fr;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.25fr .75fr}}
+.hero h1{margin-bottom:.3em}.hero h1 span{display:block;font-size:.38em;font-style:italic;font-weight:500;color:var(--gold);margin-top:.5em;letter-spacing:0}
+.hero .lead{font-size:1.25rem}.hero .meta{margin-top:1.5rem;font-size:.95rem;color:var(--gold)}
+.hero-copy>*{animation:rise .8s .1s both}.hero-copy>:nth-child(2){animation-delay:.22s}.hero-copy>:nth-child(3){animation-delay:.36s}.hero-copy>:nth-child(4){animation-delay:.5s}.hero-copy>:nth-child(5){animation-delay:.62s}
+.seal{width:min(70vw,380px);margin-inline:auto;color:var(--gold);animation:rise 1s .4s both}
+.seal .ring{transform-box:view-box;transform-origin:200px 200px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.damero{animation:chess 5s linear infinite}@keyframes chess{to{background-position:28px 0}}
+.marquee{overflow:hidden;background:var(--ink);color:var(--sand);border-bottom:2px solid var(--gold)}
+.track{display:flex;width:max-content;animation:slide 38s linear infinite}.marquee:hover .track{animation-play-state:paused}
+.track ul{display:flex;list-style:none;margin:0;padding:.7rem 0;flex-shrink:0}
+.track li{padding:0 1.5rem;white-space:nowrap;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase}
+.track li::after{content:"✦";color:var(--gold);margin-left:3rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+.facts{display:grid;gap:1rem}
+.fact{border:2px solid var(--ink);padding:1.3rem;background:var(--cream);transition:transform .25s,box-shadow .25s}
+.fact:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--ink)}
+.fact b{display:block;font-family:var(--font-display),Georgia,serif;font-size:1.6rem;line-height:1.15;margin-bottom:.3rem}
+.fact p{margin:.4rem 0 1rem}
+.btn{transition:transform .2s,background .2s,color .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 rgba(43,26,18,.25)}.btn:active{transform:none;box-shadow:none}
+header.top{transition:box-shadow .3s}header.top.scrolled{box-shadow:0 4px 18px rgba(43,26,18,.18)}
+nav a{position:relative}
+.mbar{display:none}
+@media(max-width:860px){
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  .mbar{display:grid;grid-template-columns:1fr 1.4fr;gap:.6rem;position:fixed;inset:auto 0 0 0;z-index:60;padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));background:var(--cream);border-top:2px solid var(--ink)}
+  .mbar .btn{min-height:52px;padding-inline:.5rem}
+  section{padding-block:3.5rem}
+  .btns .btn{flex:1 1 100%}
+  .hero{padding-top:3.5rem}
+}
+@media(prefers-reduced-motion:no-preference){
+  html.js main section:not(.hero) .wrap>*{opacity:0;transform:translateY(24px);transition:opacity .75s ease,transform .75s ease}
+  html.js main section:not(.hero) .wrap>*.in{opacity:1;transform:none}
+}
+/* ---- v3: compacidad y orden ---- */
+section{padding-block:clamp(2.5rem,6vw,4.25rem)}
+.hero{padding:clamp(2.5rem,7vw,5rem) 0 clamp(2.5rem,6vw,4rem)}
+.hero .wrap{gap:1.5rem}
+.seal{width:min(60vw,300px)}
+@media(max-width:599px){.seal{display:none}}
+.cols{gap:1.5rem 3.5rem;align-items:center}
+h2{margin-bottom:.35em}.eyebrow{margin-bottom:.5rem}p{margin-bottom:.8em}
+.band{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between;border:2px solid var(--ink);padding:1.25rem 1.5rem;background:var(--cream)}
+.band p{margin:0;max-width:52ch}
+form{max-width:none;width:100%}
+.facts .fact{padding:1rem 1.2rem}.fact b{font-size:1.4rem}
+.btns{margin-top:1rem}
+.foot{display:grid;gap:1.5rem}.foot p{margin:0}
+@media(min-width:760px){.foot{grid-template-columns:1.3fr 1fr 1.2fr}}
+footer{padding:2.25rem 0}
+@media(max-width:860px){.btns .btn{flex:1 1 auto}.hero .btns .btn{flex:1 1 100%}.band .btn{width:100%}}
+/* ---- v4: fotos reales ---- */
+.hero-copy>*,.seal,.hero-photo{animation-fill-mode:backwards}
+.hero .wrap{grid-template-columns:1fr}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.05fr .95fr;gap:3rem}}
+.hero-photo{position:relative;margin:0 6px 6px 0;border:2px solid var(--gold);aspect-ratio:16/10;box-shadow:8px 8px 0 rgba(176,141,74,.3);animation:rise 1s .3s backwards}
+@media(min-width:900px){.hero-photo{aspect-ratio:4/3.3}}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:68% 50%}
+.hero-photo .seal{position:absolute;left:-16px;bottom:-16px;display:block;width:96px;margin:0;padding:3px;background:var(--ink);border-radius:50%;animation:none}
+.dishes,.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin:0 0 1.25rem}
+.gal{margin:0}
+.dishes figure,.gal figure{margin:0;overflow:hidden;border:2px solid var(--ink);aspect-ratio:1}
+.dishes img,.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.dishes figure:hover img,.gal figure:hover img{transform:scale(1.05)}
+.gal figure:first-child{grid-column:1/-1;aspect-ratio:21/9}
+.gal figure:first-child img{object-position:68% 50%}
+@media(max-width:599px){.hero-photo .seal{width:72px;left:-8px;bottom:-12px}.gal figure:first-child{aspect-ratio:16/10}}
+/* ---- v5: profundidad 3D (solo CSS, sin librerías) ---- */
+.floor{position:absolute;left:-25%;right:-25%;bottom:0;height:62%;perspective:520px;pointer-events:none;-webkit-mask-image:linear-gradient(to top,#000 5%,transparent 85%);mask-image:linear-gradient(to top,#000 5%,transparent 85%)}
+.floor i{position:absolute;inset:0;transform:rotateX(64deg);transform-origin:50% 100%}
+.floor b{position:absolute;inset:-80px 0 0;background:repeating-conic-gradient(rgba(176,141,74,.3) 0 25%,transparent 0 50%) 0 0/80px 80px;animation:floorMove 7s linear infinite}
+@keyframes floorMove{to{transform:translateY(80px)}}
+[data-tilt]{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;transform-style:preserve-3d}
+.hero-photo .seal{transform:translateZ(60px);filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
+.btn{box-shadow:0 4px 0 rgba(43,26,18,.3)}.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 rgba(43,26,18,.3)}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(43,26,18,.3)}
+.hero .btn{box-shadow:0 4px 0 rgba(0,0,0,.4)}
+@media(prefers-reduced-motion:no-preference){
+  html.js main section:not(.hero) .wrap>*{transform:perspective(1000px) rotateX(9deg) translateY(28px);transform-origin:50% 100%}
+  html.js main section:not(.hero) .wrap>*.in{transform:none}
+}
+@media(prefers-reduced-motion:reduce){[data-tilt],.hero-photo .seal{transform:none}}
+/* ---- v6: detalles 3D pulidos ---- */
+[data-tilt]{position:relative;box-shadow:var(--sx,0px) var(--sy,14px) 30px rgba(43,26,18,.28)}
+.hero-photo{box-shadow:var(--sx,0px) var(--sy,14px) 44px rgba(0,0,0,.6)}
+.hero-photo::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:2px solid rgba(176,141,74,.65);transform:translateZ(-50px);pointer-events:none}
+[data-tilt]::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.3),transparent 55%);transform:translateZ(1px)}
+[data-tilt]:hover::after{opacity:1}
+@media(hover:hover) and (pointer:fine){.gal:hover figure:not(:hover),.dishes:hover figure:not(:hover){opacity:.72;filter:saturate(.75)}.gal figure,.dishes figure{transition:transform .25s ease-out,opacity .3s,filter .3s}}
+@media(prefers-reduced-motion:no-preference){
+  .floor{transform:translateY(calc(var(--scroll,0)*.22px))}
+  .hero-copy{transform:translateY(calc(var(--scroll,0)*-.06px))}
+  .hero::after{transform:translateY(calc(var(--scroll,0)*.15px))}
+}
+@media(prefers-reduced-motion:reduce){[data-tilt]::after,.hero-photo::before{display:none}}
+/* ---- v7: optimización móvil ---- */
+.hero.off *,.hero.off::after{animation-play-state:paused}
+.floor b{will-change:transform}
+@media(hover:none){
+  .hero-photo{animation:rise 1s .3s backwards,sway 10s 1.3s ease-in-out infinite alternate}
+  @keyframes sway{from{transform:perspective(900px) rotateY(-4deg) rotateX(1.5deg)}to{transform:perspective(900px) rotateY(4deg) rotateX(-1.5deg)}}
+  .hero-photo .seal{filter:none}
+  [data-tilt]{box-shadow:0 8px 16px rgba(43,26,18,.25)}.hero-photo{box-shadow:0 12px 26px rgba(0,0,0,.55)}
+  [data-tilt]:active{transform:perspective(900px) scale(.98)}
+  [data-tilt]::after{display:none}
+  a,button,figure{-webkit-tap-highlight-color:transparent}
+}
+@media(max-width:599px){
+  .floor{height:46%}.floor b{animation-duration:9s}
+  .dishes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.7rem;margin-inline:-1.25rem;padding:0 1.25rem .5rem;scrollbar-width:none}
+  .dishes::-webkit-scrollbar{display:none}
+  .dishes figure{flex:0 0 76%;aspect-ratio:4/5;scroll-snap-align:center}
+}
+@media(prefers-reduced-motion:no-preference) and (max-width:599px){
+  html.js main section:not(.hero) .wrap>*{transform:translateY(20px)}
+  html.js main section:not(.hero) .wrap>*.in{transform:none}
+}
+@media(prefers-reduced-motion:reduce){.hero-photo{animation:none}}
+
+.preview-note{background:var(--gold);color:var(--ink);text-align:center;padding:.5rem 1rem;font-weight:700;font-size:.9rem}</style></head>
+<body>
+<div class="preview-note">Vista previa local (HTML autónomo). La versión final es la de Next.js.</div>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="#inicio">Los Alcaldes<small>Daganzo de Arriba</small></a>
+<button class="menu-btn" id="mb" aria-expanded="false" aria-controls="menu"><span class="sr">Menú</span><span aria-hidden="true">☰</span></button>
+<nav id="menu" aria-label="Principal"><ul>
+<li><a href="#carta">Carta</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#galeria">Galería</a></li><li><a href="#eventos">Eventos</a></li><li><a href="#contacto">Contacto</a></li><li><a href="#reservas">Reservas</a></li></ul></nav>
+</div></header>
+<main id="contenido">
+<section id="inicio" class="hero" aria-labelledby="h1"><div class="floor" aria-hidden="true"><i><b></b></i></div><div class="wrap"><div class="hero-copy">
+<p class="eyebrow">Cocina madrileña · Daganzo de Arriba</p>
+<h1 id="h1">Los Alcaldes<span>Mesa de Castilla, a la madrileña.</span></h1>
+<p>Recetario de Madrid en un espacioso salón de inspiración renacentista castellana. Mantel largo, silla de madera y sobremesa sin prisa.</p>
+<div class="btns"><a class="btn" href="#reservas">Reservar mesa</a><a class="btn ghost" href="tel:+34918845269">Llamar al 918 84 52 69</a></div>
+<p class="meta">Calle de Fresno de Torote, 24, 28814 Daganzo de Arriba, Madrid · 10-20 € por persona</p></div><figure class="hero-photo" data-tilt><img src="public/images/local.jpg" alt="Fachada del restaurante con soportales de piedra, tejado de teja y portón de hierro forjado"></figure></div></section>
+<div class="damero" aria-hidden="true"></div><div class="marquee"><div class="track"><ul><li>Recetario madrileño</li><li>Inspiración renacentista castellana</li><li>Daganzo de Arriba</li><li>10-20 € por persona</li><li>Tel. 918 84 52 69</li></ul><ul aria-hidden="true"><li>Recetario madrileño</li><li>Inspiración renacentista castellana</li><li>Daganzo de Arriba</li><li>10-20 € por persona</li><li>Tel. 918 84 52 69</li></ul></div></div>
+<section id="carta" aria-labelledby="h2c"><div class="wrap"><p class="eyebrow">La carta</p><h2 id="h2c">Cocina madrileña</h2><div class="dishes" role="group" aria-label="Fotos de platos. En móvil, desliza para ver más." tabindex="0"><figure data-tilt><img src="public/images/entrecot.jpg" alt="Carne a la parrilla con patatas fritas, ensalada y un tomate asado" loading="lazy"></figure><figure data-tilt><img src="public/images/alcachofas-almejas.jpg" alt="Alcachofas con almejas y perejil en un plato blanco" loading="lazy"></figure><figure data-tilt><img src="public/images/plato-guiso.jpg" alt="Plato de carne en dados con zanahoria, verduras y perejil" loading="lazy"></figure></div><div class="band"><p>La carta completa y los precios se consultan por teléfono. Precio orientativo: 10-20 € por persona.</p><a class="btn" href="tel:+34918845269">Llamar al 918 84 52 69</a></div></div></section>
+<section id="nosotros" class="alt" aria-labelledby="h2n"><div class="wrap cols"><div><p class="eyebrow">Sobre nosotros</p><h2 id="h2n">Comer sin prisa, a la castellana</h2><p>Sillas de madera, manteles largos y suelo de damero en un salón amplio de Daganzo de Arriba. Un restaurante tradicional para comidas en familia, de grupo o de celebración.</p></div><div class="facts"><div class="fact"><b>Cocina madrileña</b>Recetario de Madrid.</div><div class="fact"><b>Salón castellano</b>De inspiración renacentista, amplio y tradicional.</div><div class="fact"><b>10-20 € por persona</b>Precio orientativo.</div></div></div></section>
+<section id="galeria" aria-labelledby="h2g"><div class="wrap"><p class="eyebrow">Galería</p><h2 id="h2g">El local y la mesa</h2><div class="gal"><figure data-tilt><img src="public/images/local.jpg" alt="Fachada del restaurante con soportales de piedra, tejado de teja y portón de hierro forjado" loading="lazy"></figure><figure data-tilt><img src="public/images/postre.jpg" alt="Postre de hojaldre con nata montada y caramelo" loading="lazy"></figure><figure data-tilt><img src="public/images/arroz-con-leche.jpg" alt="Cuenco de arroz con leche espolvoreado con canela" loading="lazy"></figure><figure data-tilt><img src="public/images/tostas.jpg" alt="Tostas de pan con tomate picado y rúcula sobre pizarra" loading="lazy"></figure></div></div></section>
+<section id="eventos" class="alt" aria-labelledby="h2e"><div class="wrap"><p class="eyebrow">Eventos</p><h2 id="h2e">Celebraciones y comidas de grupo</h2><div class="band"><p>Dinos la fecha, cuántos sois y qué celebráis. Te respondemos con disponibilidad y condiciones.</p><a class="btn" href="tel:+34918845269">Consultar fechas</a></div></div></section>
+<section id="contacto" aria-labelledby="h2k"><div class="wrap cols"><div><p class="eyebrow">Contacto</p><h2 id="h2k">Dónde estamos</h2>
+<dl><dt>Dirección</dt><dd><address>Calle de Fresno de Torote, 24, 28814 Daganzo de Arriba, Madrid</address></dd>
+<dt>Teléfono</dt><dd><a href="tel:+34918845269">918 84 52 69</a></dd><dt>Horario</dt><dd>Consúltalo por teléfono.</dd></dl>
+<div class="btns"><a class="btn" href="tel:+34918845269">Llamar</a>
+<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=Restaurante%20Los%20Alcaldes%2C%20Calle%20de%20Fresno%20de%20Torote%2024%2C%2028814%20Daganzo%20de%20Arriba" target="_blank" rel="noopener noreferrer">Cómo llegar<span class="sr"> (pestaña nueva)</span></a></div></div>
+<div id="mapbox" class="map"><div><p>El mapa lo sirve Google. Solo se carga si lo pides.</p><button class="btn" type="button" id="mapbtn">Cargar mapa</button></div></div></div></section>
+<section id="reservas" class="alt" aria-labelledby="h2r"><div class="wrap cols" style="align-items:start"><div><p class="eyebrow">Reservas</p><h2 id="h2r">Solicita tu mesa</h2><p>Envía la solicitud y te contactaremos para confirmar la mesa. Hasta entonces, la reserva no está confirmada.</p><p>¿Es para hoy? Llama mejor al <a href="tel:+34918845269">918 84 52 69</a>.</p></div><form id="f" novalidate>
+<div class="hp" aria-hidden="true"><label>No rellenar<input name="web" tabindex="-1" autocomplete="off"></label></div>
+<div><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" maxlength="80" required></div>
+<div><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" required></div>
+<div class="row"><div><label for="fecha">Fecha</label><input id="fecha" name="fecha" type="date" required></div><div><label for="hora">Hora</label><input id="hora" name="hora" type="time" required></div><div><label for="personas">Personas</label><input id="personas" name="personas" type="number" min="1" max="40" value="2" required></div></div>
+<div><label for="comentarios">Comentarios (opcional)</label><textarea id="comentarios" name="comentarios" rows="3" maxlength="500"></textarea></div>
+<div class="check"><input id="consent" name="consent" type="checkbox"><label for="consent">Acepto el tratamiento de mis datos para gestionar la reserva.</label></div>
+<p class="err" id="err" role="alert" hidden></p>
+<button class="btn" type="submit">Enviar solicitud</button>
+<div role="status" aria-live="polite" id="st"></div></form></div></section>
+</main><div class="mbar"><a class="btn ghost" href="tel:+34918845269">Llamar</a><a class="btn" href="#reservas">Reservar mesa</a></div>
+<footer><div class="wrap"><p><strong>Restaurante Los Alcaldes</strong><br>Calle de Fresno de Torote, 24, 28814 Daganzo de Arriba, Madrid<br><a href="tel:+34918845269">918 84 52 69</a></p></div></footer>
+<script>
+(function(){
+var mb=document.getElementById('mb'),menu=document.getElementById('menu');
+mb.addEventListener('click',function(){var o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){menu.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+var today=new Date().toISOString().slice(0,10);document.getElementById('fecha').min=today;
+document.getElementById('mapbtn').addEventListener('click',function(){
+var b=document.getElementById('mapbox'),i=document.createElement('iframe');
+i.title='Mapa de Google con la ubicación del restaurante';i.loading='lazy';i.setAttribute('sandbox','allow-scripts allow-same-origin allow-popups');
+i.src='https://www.google.com/maps?q='+encodeURIComponent('Restaurante Los Alcaldes, Calle de Fresno de Torote 24, 28814 Daganzo de Arriba')+'&output=embed';
+b.className='map-frame';b.textContent='';b.appendChild(i)});
+document.getElementById('f').addEventListener('submit',function(e){
+e.preventDefault();var f=e.target,v=function(n){return (f.elements[n].value||'').trim()},err=document.getElementById('err'),st=document.getElementById('st'),m='';
+if(v('web'))return;
+if(v('nombre').length<2)m='Escribe tu nombre para poder confirmarte la mesa.';
+else if(!/^\+?[\d\s-]{9,16}$/.test(v('telefono')))m='Revisa el teléfono: necesitamos al menos 9 cifras.';
+else if(!v('fecha')||v('fecha')<today)m='Elige el día de hoy o uno posterior.';
+else if(!v('hora'))m='Indica a qué hora queréis venir.';
+else if(!(+v('personas')>=1&&+v('personas')<=40))m='Indica de 1 a 40 personas.';
+else if(!f.elements.consent.checked)m='Marca la casilla para gestionar la reserva.';
+err.hidden=!m;err.textContent=m;st.textContent='';
+if(m)return;
+var p=document.createElement('p');p.className='status';p.textContent='La reserva online aún no está activa. Para reservar, llama al 918 84 52 69.';st.appendChild(p)});
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
+if(!rm&&fine)document.querySelectorAll('[data-tilt]').forEach(function(el){
+el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5,s=function(k,v){el.style.setProperty(k,v)};s('--ry',(x*10).toFixed(2)+'deg');s('--rx',(-y*8).toFixed(2)+'deg');s('--mx',((x+.5)*100).toFixed(1)+'%');s('--my',((y+.5)*100).toFixed(1)+'%');s('--sx',(-x*26).toFixed(1)+'px');s('--sy',(14-y*20).toFixed(1)+'px')});
+el.addEventListener('pointerleave',function(){var s=function(k,v){el.style.setProperty(k,v)};s('--rx','0deg');s('--ry','0deg');s('--sx','0px');s('--sy','14px')})});
+var hv=true,hr=document.getElementById('inicio');if('IntersectionObserver' in window)new IntersectionObserver(function(es){hv=es[0].isIntersecting;hr.classList.toggle('off',!hv)}).observe(hr);
+if(!rm)addEventListener('scroll',function(){if(!hv)return;document.getElementById('inicio').style.setProperty('--scroll',Math.min(scrollY,900))},{passive:true});
+})();
+</script></body></html>
